@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Fadez Studio | Master Barber COLDWRISTLO | Rockford, IL</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Great Vibes (Script matching business card), Cinzel (Classic Bold), Inter (Clean UI) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: '#0B0B0D',
+                        charcoal: '#151519',
+                        slateDark: '#1E1E24',
+                        gold: {
+                            DEFAULT: '#C59B3B',
+                            light: '#DFBA58',
+                            dark: '#9E7923',
+                        },
+                        cream: {
+                            DEFAULT: '#F5EFE6',
+                            dark: '#E5DCCB',
+                        }
+                    },
+                    fontFamily: {
+                        script: ['"Great Vibes"', 'cursive'],
+                        display: ['"Cinzel"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-obsidian text-cream font-sans antialiased selection:bg-gold selection:text-obsidian overflow-x-hidden">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-obsidian/95 backdrop-blur-md border-b border-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Custom SVG Logo Inspired by Business Card -->
+                <a href="#" class="flex items-center space-x-3 group focus:outline-none">
+                    <div class="w-11 h-11 rounded-full bg-cream border-2 border-gold flex items-center justify-center shadow-lg shadow-gold/10 group-hover:scale-105 transition-transform">
+                        <!-- Custom Straight Razor SVG -->
+                        <svg class="w-7 h-7 text-obsidian" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Razor Handle -->
+                            <path d="M10 38C10 36.3431 11.3431 35 13 35H47C49.7614 35 52 37.2386 52 40C52 42.7614 49.7614 45 47 45H13C11.3431 45 10 43.6569 10 42V38Z" fill="#151519"/>
+                            <!-- Pivot Pin -->
+                            <circle cx="47" cy="40" r="2" fill="#C59B3B"/>
+                            <circle cx="14" cy="40" r="1.5" fill="#C59B3B"/>
+                            <!-- Razor Blade -->
+                            <path d="M46 37L24 16C22.5 14.5 20 15 19 17L16 22L43 41" fill="#C59B3B" stroke="#151519" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-script text-3xl text-gold tracking-wide -mb-1">Signature</span>
+                        <span class="font-display text-sm font-extrabold tracking-[0.25em] text-cream uppercase">FADEZ</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu Links -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium tracking-wider uppercase">
+                    <a href="#services" class="text-cream/80 hover:text-gold transition-colors">Services</a>
+                    <a href="#barber" class="text-cream/80 hover:text-gold transition-colors">Master Barber</a>
+                    <a href="#lookbook" class="text-cream/80 hover:text-gold transition-colors">Style & Vibe</a>
+                    <a href="#location" class="text-cream/80 hover:text-gold transition-colors">Location</a>
+                </nav>
+
+                <!-- Desktop Actions -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="tel:7795377218" class="text-xs font-semibold tracking-wider text-cream/90 hover:text-gold transition-colors flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                        779-537-7218
+                    </a>
+                    <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="bg-gold hover:bg-gold-light text-obsidian font-bold text-xs uppercase tracking-widest px-5 py-3 rounded-lg shadow-lg shadow-gold/20 transition-all transform hover:-translate-y-0.5">
+                        Book on Booksy
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex md:hidden items-center gap-2">
+                    <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="bg-gold text-obsidian font-bold text-xs uppercase tracking-wider px-3.5 py-2 rounded-lg">
+                        Book Now
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="p-2.5 rounded-lg text-cream hover:text-gold hover:bg-slateDark focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path id="menu-icon-open" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                            <path id="menu-icon-close" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-b border-gold/20 px-4 pt-3 pb-6 space-y-3">
+            <a href="#services" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-cream hover:bg-slateDark hover:text-gold">Services & Pricing</a>
+            <a href="#barber" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-cream hover:bg-slateDark hover:text-gold">Master Barber COLDWRISTLO</a>
+            <a href="#lookbook" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-cream hover:bg-slateDark hover:text-gold">Lookbook & Cuts</a>
+            <a href="#location" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-cream hover:bg-slateDark hover:text-gold">Location & Hours</a>
+            <div class="pt-3 border-t border-cream/10 flex flex-col gap-3">
+                <a href="tel:7795377218" class="w-full text-center py-3 rounded-lg border border-gold/50 text-gold font-semibold text-sm">
+                    Call 779-537-7218
+                </a>
+                <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="w-full text-center py-3 rounded-lg bg-gold text-obsidian font-bold text-sm uppercase tracking-wider">
+                    Book Appointment on Booksy
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-16 sm:py-24 lg:py-32 border-b border-gold/20">
+        <!-- Decorative Background Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-gold blur-3xl"></div>
+            <div class="absolute -bottom-24 -left-24 w-96 h-96 rounded-full bg-cream blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <!-- Location & Status Badge -->
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-charcoal border border-gold/40 text-xs font-semibold uppercase tracking-widest text-gold">
+                        <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                        Rockford, IL (815) • 3004 Charles St
+                    </div>
+
+                    <!-- Main Title -->
+                    <div class="space-y-2">
+                        <h1 class="leading-none">
+                            <span class="block font-script text-6xl sm:text-7xl lg:text-8xl text-gold drop-shadow-sm">Signature</span>
+                            <span class="block font-display text-5xl sm:text-6xl lg:text-7xl font-black tracking-[0.18em] text-cream uppercase -mt-2 sm:-mt-4">FADEZ</span>
+                        </h1>
+                        <p class="font-display text-lg sm:text-xl text-cream/90 tracking-widest uppercase pt-2">
+                            Master Barber <span class="text-gold font-bold">COLDWRISTLO</span>
+                        </p>
+                    </div>
+
+                    <!-- Slogan -->
+                    <p class="text-xl sm:text-2xl font-medium italic text-cream/85 max-w-xl mx-auto lg:mx-0">
+                        “Making fadez great again!” — Precision blends, razor-sharp lineups, and luxury studio grooming in the heart of Rockford.
+                    </p>
+
+                    <!-- Primary & Secondary CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-extrabold text-sm uppercase tracking-widest shadow-xl shadow-gold/25 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                            <span>Book Appointment</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </a>
+                        <a href="tel:7795377218" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-charcoal hover:bg-slateDark border border-gold/40 text-cream font-bold text-sm uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+                            <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            <span>Call 779-537-7218</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Highlights -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-cream/10 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="font-display text-xl sm:text-2xl font-bold text-gold">100%</div>
+                            <div class="text-xs text-cream/70 uppercase tracking-wider">Razor Precision</div>
+                        </div>
+                        <div>
+                            <div class="font-display text-xl sm:text-2xl font-bold text-gold">815</div>
+                            <div class="text-xs text-cream/70 uppercase tracking-wider">Rockford Studio</div>
+                        </div>
+                        <div>
+                            <div class="font-display text-xl sm:text-2xl font-bold text-gold">Booksy</div>
+                            <div class="text-xs text-cream/70 uppercase tracking-wider">Instant Booking</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Visual: Digital Business Card Emblem -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- Glow Backdrop -->
+                        <div class="absolute -inset-2 bg-gradient-to-tr from-gold/40 via-cream/20 to-gold/40 rounded-3xl blur-xl opacity-75"></div>
+                        
+                        <!-- Signature Cream & Gold Emblem Card (Inspired directly by the user's card) -->
+                        <div class="relative bg-cream text-obsidian rounded-2xl p-8 sm:p-10 shadow-2xl border-4 border-gold/80 flex flex-col items-center text-center">
+                            <!-- Circular Emblem -->
+                            <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-full border-4 border-gold bg-cream-dark/60 flex flex-col items-center justify-center relative shadow-inner p-4">
+                                <!-- Diagonal Razor Blade Background Accent -->
+                                <svg class="w-40 h-40 text-gold/25 absolute" viewBox="0 0 100 100" fill="none">
+                                    <line x1="25" y1="10" x2="75" y2="90" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+                                </svg>
+                                
+                                <span class="font-script text-5xl sm:text-6xl text-gold-dark drop-shadow-sm relative z-10 -mb-2">Signature</span>
+                                <span class="font-display text-2xl sm:text-3xl font-black tracking-[0.2em] text-obsidian relative z-10">FADEZ</span>
+                                
+                                <!-- Straight Razor Graphic -->
+                                <svg class="w-36 h-10 mt-2 relative z-10" viewBox="0 0 160 40" fill="none">
+                                    <rect x="10" y="14" width="135" height="12" rx="6" fill="#151519"/>
+                                    <circle cx="20" cy="20" r="2.5" fill="#C59B3B"/>
+                                    <circle cx="135" cy="20" r="2.5" fill="#C59B3B"/>
+                                    <path d="M132 14L148 32" stroke="#9E7923" stroke-width="3" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+
+                            <div class="mt-6 space-y-1">
+                                <h2 class="font-display font-extrabold text-lg tracking-widest uppercase text-obsidian">COLDWRISTLO</h2>
+                                <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark">Master Barber • Studio 815</p>
+                                <p class="text-sm italic text-obsidian/80 pt-2">“Making fadez great again!”</p>
+                            </div>
+
+                            <div class="w-full mt-6 pt-5 border-t border-obsidian/15 flex flex-col gap-2 text-xs font-medium text-obsidian/80">
+                                <div class="flex justify-between items-center">
+                                    <span>Direct Line:</span>
+                                    <a href="tel:7795377218" class="font-bold text-obsidian hover:text-gold-dark underline">779-537-7218</a>
+                                </div>
+                                <div class="flex justify-between items-center">
+                                    <span>Studio Address:</span>
+                                    <span class="font-semibold">3004 Charles St, Rockford</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Section -->
+    <section id="services" class="py-20 bg-charcoal border-b border-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">Studio Menu</span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-cream">Signature Services & Cuts</h2>
+                <p class="text-cream/75 text-base sm:text-lg">
+                    Every cut is tailored to your head shape, hair texture, and style. Select a service below to preview details or book directly on Booksy.
+                </p>
+            </div>
+
+            <!-- Interactive Category Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" id="service-filters">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-gold text-obsidian transition-all">
+                    All Services
+                </button>
+                <button data-filter="fades" class="filter-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-slateDark text-cream hover:border-gold/50 border border-transparent transition-all">
+                    Fades & Cuts
+                </button>
+                <button data-filter="beard" class="filter-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-slateDark text-cream hover:border-gold/50 border border-transparent transition-all">
+                    Beard & Razor
+                </button>
+                <button data-filter="vip" class="filter-btn px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider bg-slateDark text-cream hover:border-gold/50 border border-transparent transition-all">
+                    VIP Packages
+                </button>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="services-grid">
+                
+                <!-- Service 1 -->
+                <div data-category="fades" class="service-card bg-obsidian rounded-2xl p-6 sm:p-7 border border-gold/20 hover:border-gold transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="px-3 py-1 rounded-md bg-gold/15 text-gold text-xs font-bold uppercase tracking-wider">Most Popular</span>
+                            <span class="font-display text-2xl font-extrabold text-gold">$40</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-cream group-hover:text-gold transition-colors">Signature Skin Fade</h3>
+                        <p class="text-xs text-cream/60 uppercase tracking-wider mt-1 mb-3">45 Mins • Foil Shaver & Straight Razor</p>
+                        <p class="text-sm text-cream/80 leading-relaxed">
+                            Seamless bald, low, mid, or high skin fade blended to perfection, finished with a crisp straight-razor edge up and styling.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream/10 flex items-center gap-3">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-bold text-xs uppercase tracking-widest transition-colors">
+                            Book This Service
+                        </a>
+                        <button onclick="openPreviewModal('Signature Skin Fade', '$40', '45 Mins', 'Includes precision clipper fade, foil shaver zero-finish, hot lather neck shave, razor lineup, and premium styling product.')" class="p-3 rounded-xl bg-slateDark hover:bg-cream/10 text-cream border border-cream/15 text-xs font-semibold" title="Service Details">
+                            Info
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div data-category="fades beard" class="service-card bg-obsidian rounded-2xl p-6 sm:p-7 border border-gold/20 hover:border-gold transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="px-3 py-1 rounded-md bg-cream/10 text-cream text-xs font-bold uppercase tracking-wider">Full Combo</span>
+                            <span class="font-display text-2xl font-extrabold text-gold">$55</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-cream group-hover:text-gold transition-colors">Haircut & Beard Sculpt</h3>
+                        <p class="text-xs text-cream/60 uppercase tracking-wider mt-1 mb-3">60 Mins • Complete Transformation</p>
+                        <p class="text-sm text-cream/80 leading-relaxed">
+                            Any signature fade or scissor cut paired with a detailed beard trim, custom cheek/neckline razor sculpting, and beard oil treatment.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream/10 flex items-center gap-3">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-bold text-xs uppercase tracking-widest transition-colors">
+                            Book This Service
+                        </a>
+                        <button onclick="openPreviewModal('Haircut & Beard Sculpt', '$55', '60 Mins', 'Full haircut of choice + detailed beard shaping, straight razor line work, hot towel steam, and nourishing beard balm.')" class="p-3 rounded-xl bg-slateDark hover:bg-cream/10 text-cream border border-cream/15 text-xs font-semibold">
+                            Info
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div data-category="fades" class="service-card bg-obsidian rounded-2xl p-6 sm:p-7 border border-gold/20 hover:border-gold transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="px-3 py-1 rounded-md bg-cream/10 text-cream text-xs font-bold uppercase tracking-wider">Clean & Sharp</span>
+                            <span class="font-display text-2xl font-extrabold text-gold">$35</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-cream group-hover:text-gold transition-colors">Classic Taper & Lineup</h3>
+                        <p class="text-xs text-cream/60 uppercase tracking-wider mt-1 mb-3">35 Mins • Natural Blend</p>
+                        <p class="text-sm text-cream/80 leading-relaxed">
+                            Clean temple and neckline taper with detailed top shear/clipper work and a surgical straight-razor hairline finish.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream/10 flex items-center gap-3">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-bold text-xs uppercase tracking-widest transition-colors">
+                            Book This Service
+                        </a>
+                        <button onclick="openPreviewModal('Classic Taper & Lineup', '$35', '35 Mins', 'Ideal for maintaining a clean, sharp look with natural sideburn and nape tapers plus razor lineup.')" class="p-3 rounded-xl bg-slateDark hover:bg-cream/10 text-cream border border-cream/15 text-xs font-semibold">
+                            Info
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div data-category="beard" class="service-card bg-obsidian rounded-2xl p-6 sm:p-7 border border-gold/20 hover:border-gold transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="px-3 py-1 rounded-md bg-cream/10 text-cream text-xs font-bold uppercase tracking-wider">Razor Craft</span>
+                            <span class="font-display text-2xl font-extrabold text-gold">$30</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-cream group-hover:text-gold transition-colors">Hot Towel Straight Razor Shave</h3>
+                        <p class="text-xs text-cream/60 uppercase tracking-wider mt-1 mb-3">30 Mins • Essential Oils & Steam</p>
+                        <p class="text-sm text-cream/80 leading-relaxed">
+                            Traditional hot eucalyptus towel wrap, rich warm lather, close straight-razor shave or beard detail, and cooling aftershave splash.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream/10 flex items-center gap-3">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-bold text-xs uppercase tracking-widest transition-colors">
+                            Book This Service
+                        </a>
+                        <button onclick="openPreviewModal('Hot Towel Straight Razor Shave', '$30', '30 Mins', 'Relaxing double hot towel treatment with rich lather, precision straight razor work, and cold towel pore seal.')" class="p-3 rounded-xl bg-slateDark hover:bg-cream/10 text-cream border border-cream/15 text-xs font-semibold">
+                            Info
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div data-category="fades" class="service-card bg-obsidian rounded-2xl p-6 sm:p-7 border border-gold/20 hover:border-gold transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="px-3 py-1 rounded-md bg-cream/10 text-cream text-xs font-bold uppercase tracking-wider">Under 16</span>
+                            <span class="font-display text-2xl font-extrabold text-gold">$30</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-cream group-hover:text-gold transition-colors">Kids Cut & Sharp Edge</h3>
+                        <p class="text-xs text-cream/60 uppercase tracking-wider mt-1 mb-3">30 Mins • Patient & Fresh</p>
+                        <p class="text-sm text-cream/80 leading-relaxed">
+                            Fresh fades, tapers, or classic styles for the youth—keeping the next generation in Rockford looking clean and confident.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-cream/10 flex items-center gap-3">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-bold text-xs uppercase tracking-widest transition-colors">
+                            Book This Service
+                        </a>
+                        <button onclick="openPreviewModal('Kids Cut & Sharp Edge', '$30', '30 Mins', 'Custom fade or trim tailored for kids and teens with clean edge work and optional light styling.')" class="p-3 rounded-xl bg-slateDark hover:bg-cream/10 text-cream border border-cream/15 text-xs font-semibold">
+                            Info
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div data-category="vip beard fades" class="service-card bg-gradient-to-b from-slateDark to-obsidian rounded-2xl p-6 sm:p-7 border-2 border-gold shadow-xl shadow-gold/10 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="px-3 py-1 rounded-md bg-gold text-obsidian text-xs font-extrabold uppercase tracking-wider">VIP Experience</span>
+                            <span class="font-display text-2xl font-extrabold text-gold">$75</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-cream group-hover:text-gold transition-colors">The COLDWRISTLO VIP</h3>
+                        <p class="text-xs text-gold uppercase tracking-wider mt-1 mb-3">75 Mins • All-Inclusive Luxury</p>
+                        <p class="text-sm text-cream/85 leading-relaxed">
+                            The ultimate studio session: Signature Fade, Beard Sculpt, Eyebrow Razor Detail, Double Hot Towel Facial Steam, and Black Mask treatment.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-gold/25 flex items-center gap-3">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-extrabold text-xs uppercase tracking-widest transition-colors">
+                            Book VIP Session
+                        </a>
+                        <button onclick="openPreviewModal('The COLDWRISTLO VIP', '$75', '75 Mins', 'Our flagship studio treatment: Signature Fade, Beard Sculpt, Eyebrow detailing, Hot Towel Steam, and rejuvenating facial treatment.')" class="p-3 rounded-xl bg-obsidian hover:bg-cream/10 text-gold border border-gold/40 text-xs font-semibold">
+                            Info
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet the Master Barber Section -->
+    <section id="barber" class="py-20 bg-obsidian border-b border-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Stylistic Barber Portrait Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-charcoal rounded-3xl p-8 border border-gold/30 relative overflow-hidden">
+                        <div class="aspect-[4/5] rounded-2xl bg-gradient-to-br from-slateDark via-obsidian to-charcoal border border-gold/20 flex flex-col items-center justify-center p-8 text-center relative">
+                            <!-- Custom Barber Chair / Clippers / Crown SVG Illustration -->
+                            <svg class="w-32 h-32 text-gold mb-6" viewBox="0 0 100 100" fill="none">
+                                <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/>
+                                <!-- Crown -->
+                                <path d="M28 38L34 52H66L72 38L60 46L50 32L40 46L28 38Z" fill="currentColor"/>
+                                <!-- Crossed Clippers / Blade Motif -->
+                                <path d="M32 68L68 58M68 68L32 58" stroke="#F5EFE6" stroke-width="3" stroke-linecap="round"/>
+                                <circle cx="50" cy="63" r="3" fill="currentColor"/>
+                            </svg>
+                            <span class="font-script text-4xl text-gold">Master Barber</span>
+                            <h3 class="font-display text-2xl sm:text-3xl font-black tracking-widest text-cream uppercase mt-1">COLDWRISTLO</h3>
+                            <p class="text-xs uppercase tracking-[0.25em] text-cream/60 mt-2">Rockford, Illinois • 815</p>
+                            
+                            <div class="mt-8 w-full grid grid-cols-2 gap-3 text-left">
+                                <div class="bg-obsidian/80 p-3 rounded-xl border border-cream/10">
+                                    <div class="text-xs text-gold font-bold uppercase">Specialty</div>
+                                    <div class="text-sm text-cream font-medium mt-0.5">Blurry Skin Fadez</div>
+                                </div>
+                                <div class="bg-obsidian/80 p-3 rounded-xl border border-cream/10">
+                                    <div class="text-xs text-gold font-bold uppercase">Signature</div>
+                                    <div class="text-sm text-cream font-medium mt-0.5">Surgical Razor Work</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Barber Story & Philosophy -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-block px-3.5 py-1 rounded-md bg-gold/15 border border-gold/30 text-gold text-xs font-bold uppercase tracking-widest">
+                        Behind The Chair
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-cream leading-tight">
+                        Precision Craftsmanship. <br><span class="text-gold">Zero Shortcuts.</span>
+                    </h2>
+                    <p class="text-cream/80 text-base sm:text-lg leading-relaxed">
+                        At <strong class="text-cream">Signature Fadez Studio</strong>, every appointment with <strong class="text-gold">COLDWRISTLO</strong> is built on discipline, consistency, and pride in the craft. Living by the motto <em class="text-cream">“Making fadez great again!”</em>, the studio brings elevated barbershop culture right to Charles Street in Rockford.
+                    </p>
+                    <p class="text-cream/75 text-base leading-relaxed">
+                        Whether you're stepping in before a major event, keeping your weekly taper fresh, or getting a complete beard and hot-towel reset, you leave the chair looking sharp and feeling unstoppable.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3.5 bg-charcoal p-4 rounded-xl border border-cream/10">
+                            <div class="w-10 h-10 rounded-lg bg-gold/15 text-gold flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-cream text-sm">Sanitized & Luxury Setup</h4>
+                                <p class="text-xs text-cream/70 mt-1">Hospital-grade sanitation, fresh blades every client, and a laid-back studio atmosphere.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3.5 bg-charcoal p-4 rounded-xl border border-cream/10">
+                            <div class="w-10 h-10 rounded-lg bg-gold/15 text-gold flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-cream text-sm">On-Time Appointments</h4>
+                                <p class="text-xs text-cream/70 mt-1">Easy online scheduling through Booksy so your chair is ready when you walk in.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-7 py-4 rounded-xl bg-cream hover:bg-white text-obsidian font-extrabold text-xs uppercase tracking-widest transition-all">
+                            <span>Reserve Your Chair With COLDWRISTLO</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook / Style Showcase -->
+    <section id="lookbook" class="py-20 bg-charcoal border-b border-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">The Portfolio</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-cream mt-2">Signature Cuts & Studio Vibe</h2>
+                </div>
+                <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-gold hover:text-gold-light uppercase tracking-wider flex items-center gap-1.5">
+                    <span>See More & Reviews on Booksy</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                </a>
+            </div>
+
+            <!-- Visual Style Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="bg-obsidian rounded-2xl overflow-hidden border border-gold/20 group">
+                    <div class="h-56 bg-gradient-to-tr from-obsidian via-slateDark to-gold/20 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-gold">01 // FADEZ</span>
+                            <svg class="w-6 h-6 text-gold/70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"></path></svg>
+                        </div>
+                        <div>
+                            <div class="font-script text-3xl text-gold">Blurry</div>
+                            <h3 class="font-display text-xl font-bold text-cream uppercase tracking-wider">Mid Skin Fade</h3>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <p class="text-xs text-cream/75 leading-relaxed">Zero-gap transition from foil-shaved skin into textured crown length with crisp C-cups.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-obsidian rounded-2xl overflow-hidden border border-gold/20 group">
+                    <div class="h-56 bg-gradient-to-tr from-obsidian via-slateDark to-cream/15 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-gold">02 // LINEUP</span>
+                            <svg class="w-6 h-6 text-gold/70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                        </div>
+                        <div>
+                            <div class="font-script text-3xl text-gold">Surgical</div>
+                            <h3 class="font-display text-xl font-bold text-cream uppercase tracking-wider">Razor Edge-Up</h3>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <p class="text-xs text-cream/75 leading-relaxed">Natural, razor-sharp hairline symmetry crafted with precision straight-blade detailing.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-obsidian rounded-2xl overflow-hidden border border-gold/20 group">
+                    <div class="h-56 bg-gradient-to-tr from-obsidian via-slateDark to-gold/20 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-gold">03 // BEARD</span>
+                            <svg class="w-6 h-6 text-gold/70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <div>
+                            <div class="font-script text-3xl text-gold">Sculpted</div>
+                            <h3 class="font-display text-xl font-bold text-cream uppercase tracking-wider">Beard & Fade Blend</h3>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <p class="text-xs text-cream/75 leading-relaxed">Seamless sideburn transition into a structured, conditioned beard with sharp cheek lines.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-obsidian rounded-2xl overflow-hidden border border-gold/20 group">
+                    <div class="h-56 bg-gradient-to-tr from-obsidian via-slateDark to-cream/15 p-6 flex flex-col justify-between relative">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-gold">04 // TAPER</span>
+                            <svg class="w-6 h-6 text-gold/70" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <div>
+                            <div class="font-script text-3xl text-gold">815 Classic</div>
+                            <h3 class="font-display text-xl font-bold text-cream uppercase tracking-wider">Drop Taper & Waves</h3>
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <p class="text-xs text-cream/75 leading-relaxed">Clean low-drop taper preserving crown wave depth while keeping temples and nape ultra-clean.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Location, Hours & Contact Section -->
+    <section id="location" class="py-20 bg-obsidian">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">Visit The Studio</span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-cream">Location & Booking</h2>
+                <p class="text-cream/75 text-base">
+                    Conveniently located on Charles St in Rockford, IL. Lock in your spot online via Booksy or call/text directly.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                
+                <!-- Contact & Address Details -->
+                <div class="lg:col-span-5 bg-charcoal rounded-3xl p-8 border border-gold/25 flex flex-col justify-between space-y-8">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold text-cream">Signature Fadez Studio</h3>
+                            <p class="text-sm text-gold font-medium mt-1">Master Barber COLDWRISTLO</p>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian border border-gold/30 text-gold flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs uppercase tracking-wider text-cream/60 font-bold">Studio Address</div>
+                                <p class="text-base font-semibold text-cream mt-0.5">3004 Charles St<br>Rockford, IL 61108</p>
+                                <div class="flex flex-wrap gap-3 mt-2">
+                                    <a href="https://www.google.com/maps/search/?api=1&query=3004+Charles+St+Rockford+IL+61108" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-gold hover:underline">
+                                        Get Directions →
+                                    </a>
+                                    <button onclick="copyAddress()" class="text-xs font-semibold text-cream/70 hover:text-cream">
+                                        Copy Address
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian border border-gold/30 text-gold flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                            </div>
+                            <div>
+                                <div class="text-xs uppercase tracking-wider text-cream/60 font-bold">Phone / Direct Inquiries</div>
+                                <a href="tel:7795377218" class="text-lg font-bold text-cream hover:text-gold transition-colors mt-0.5 block">779-537-7218</a>
+                                <span class="text-xs text-cream/60">signaturefadezstudio815.com</span>
+                            </div>
+                        </div>
+
+                        <!-- Studio Hours -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian border border-gold/30 text-gold flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div class="w-full">
+                                <div class="text-xs uppercase tracking-wider text-cream/60 font-bold mb-1.5">Appointment Hours</div>
+                                <div class="space-y-1 text-sm">
+                                    <div class="flex justify-between text-cream/85"><span>Tue – Fri</span><span class="font-semibold">9:00 AM – 7:00 PM</span></div>
+                                    <div class="flex justify-between text-cream/85"><span>Saturday</span><span class="font-semibold">8:00 AM – 6:00 PM</span></div>
+                                    <div class="flex justify-between text-cream/60"><span>Sun – Mon</span><span>By Booksy Availability</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="w-full py-4 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-extrabold text-xs uppercase tracking-widest text-center shadow-lg shadow-gold/20 transition-all">
+                        Open Live Schedule on Booksy
+                    </a>
+                </div>
+
+                <!-- Interactive Stylized Map & Booksy Quick Card -->
+                <div class="lg:col-span-7 bg-charcoal rounded-3xl p-4 sm:p-6 border border-gold/25 flex flex-col justify-between">
+                    <!-- Custom Stylized Rockford Map Graphic -->
+                    <div class="relative w-full h-80 sm:h-96 rounded-2xl bg-obsidian overflow-hidden border border-cream/10 flex items-center justify-center">
+                        <!-- Stylized Street Grid SVG -->
+                        <svg class="absolute inset-0 w-full h-full opacity-25" viewBox="0 0 600 400" fill="none" preserveAspectRatio="xMidYMid slice">
+                            <path d="M0 100 L600 180" stroke="#F5EFE6" stroke-width="6"/>
+                            <path d="M0 240 L600 310" stroke="#C59B3B" stroke-width="10"/>
+                            <path d="M180 0 L140 400" stroke="#F5EFE6" stroke-width="5"/>
+                            <path d="M360 0 L320 400" stroke="#F5EFE6" stroke-width="6"/>
+                            <path d="M500 0 L480 400" stroke="#F5EFE6" stroke-width="4"/>
+                            <text x="60" y="232" fill="#C59B3B" font-size="14" font-family="sans-serif" font-weight="bold" transform="rotate(6.5 60 232)">CHARLES ST (ROCKFORD, IL)</text>
+                        </svg>
+
+                        <!-- Map Pin Card -->
+                        <div class="relative z-10 bg-charcoal/95 backdrop-blur-md p-6 rounded-2xl border-2 border-gold shadow-2xl max-w-sm mx-4 text-center">
+                            <div class="w-12 h-12 rounded-full bg-gold text-obsidian flex items-center justify-center mx-auto mb-3 shadow-lg">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            </div>
+                            <h4 class="font-display font-bold text-lg text-cream">3004 Charles St</h4>
+                            <p class="text-xs text-cream/75 mt-1">Rockford, IL 61108 • Signature Fadez Studio</p>
+                            <div class="mt-4 flex flex-col sm:flex-row gap-2 justify-center">
+                                <a href="https://www.google.com/maps/search/?api=1&query=3004+Charles+St+Rockford+IL+61108" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg bg-gold text-obsidian font-bold text-xs uppercase tracking-wider hover:bg-gold-light transition-colors">
+                                    Open in Google Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Booksy Direct Bar -->
+                    <div class="mt-5 p-4 sm:p-5 rounded-2xl bg-obsidian border border-cream/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div class="text-center sm:text-left">
+                            <div class="text-xs font-bold uppercase tracking-widest text-gold">Official Booking Portal</div>
+                            <div class="text-sm font-mono text-cream/90 mt-0.5 break-all">losodabarber.booksy.com/k/</div>
+                        </div>
+                        <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="shrink-0 px-5 py-2.5 rounded-lg bg-cream text-obsidian hover:bg-white font-bold text-xs uppercase tracking-wider transition-colors">
+                            Book Now
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-charcoal border-t border-gold/20 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left">
+                    <div class="flex items-center justify-center md:justify-start space-x-2">
+                        <span class="font-script text-3xl text-gold">Signature</span>
+                        <span class="font-display text-base font-extrabold tracking-[0.25em] text-cream uppercase">FADEZ</span>
+                    </div>
+                    <p class="text-xs text-cream/65 mt-1">Master Barber COLDWRISTLO • “Making fadez great again!”</p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-6 text-xs font-semibold uppercase tracking-wider text-cream/75">
+                    <a href="#services" class="hover:text-gold transition-colors">Services</a>
+                    <a href="#barber" class="hover:text-gold transition-colors">Master Barber</a>
+                    <a href="tel:7795377218" class="hover:text-gold transition-colors">779-537-7218</a>
+                    <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="text-gold hover:underline">Booksy</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-cream/10 flex flex-col sm:flex-row items-center justify-between text-xs text-cream/50 gap-2">
+                <p>© <span id="year"></span> Signature Fadez Studio (signaturefadezstudio815.com). All rights reserved.</p>
+                <p>3004 Charles St, Rockford, IL 61108</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Preview Modal -->
+    <div id="service-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="bg-charcoal border-2 border-gold rounded-2xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative animate-fadeIn">
+            <button onclick="closePreviewModal()" aria-label="Close modal" class="absolute top-4 right-4 p-2 rounded-lg text-cream/70 hover:text-gold hover:bg-obsidian">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold">Service Breakdown</span>
+            <h3 id="modal-title" class="font-display text-2xl font-extrabold text-cream mt-1">Service Name</h3>
+            <div class="flex items-center gap-3 mt-2 pb-4 border-b border-cream/15">
+                <span id="modal-price" class="font-display text-xl font-bold text-gold">$40</span>
+                <span class="text-cream/40">•</span>
+                <span id="modal-duration" class="text-xs uppercase tracking-wider text-cream/75">45 Mins</span>
+            </div>
+            <p id="modal-desc" class="text-sm text-cream/85 leading-relaxed mt-4"></p>
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <a href="https://losodabarber.booksy.com/k/" target="_blank" rel="noopener noreferrer" class="flex-1 py-3.5 rounded-xl bg-gold hover:bg-gold-light text-obsidian font-extrabold text-xs uppercase tracking-widest text-center">
+                    Continue to Booksy
+                </a>
+                <button onclick="closePreviewModal()" class="py-3.5 px-5 rounded-xl bg-obsidian text-cream border border-cream/15 text-xs font-bold uppercase tracking-wider">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification (Replaces alert()) -->
+    <div id="toast-msg" class="fixed bottom-6 right-6 z-50 hidden bg-cream text-obsidian border-2 border-gold px-5 py-3.5 rounded-xl shadow-2xl font-semibold text-sm flex items-center gap-2.5">
+        <svg class="w-5 h-5 text-gold-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
+        <span id="toast-text">Address copied to clipboard!</span>
+    </div>
+
+    <script>
+        // Set current footer year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle Logic
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+
+        // Service Category Filter Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const serviceCards = document.querySelectorAll('.service-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Reset active styles
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-gold', 'text-obsidian');
+                    b.classList.add('bg-slateDark', 'text-cream');
+                });
+                // Set active style on clicked button
+                btn.classList.remove('bg-slateDark', 'text-cream');
+                btn.classList.add('bg-gold', 'text-obsidian');
+
+                const filter = btn.getAttribute('data-filter');
+
+                serviceCards.forEach(card => {
+                    const categories = card.getAttribute('data-category');
+                    if (filter === 'all' || categories.includes(filter)) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Service Info Preview Modal
+        const modal = document.getElementById('service-modal');
+        function openPreviewModal(title, price, duration, desc) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-price').textContent = price;
+            document.getElementById('modal-duration').textContent = duration;
+            document.getElementById('modal-desc').textContent = desc;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closePreviewModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Close modal on backdrop click
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closePreviewModal();
+            }
+        });
+
+        // Copy Address with Non-Blocking Toast Notification
+        function copyAddress() {
+            const address = "3004 Charles St, Rockford, IL 61108";
+            const tempInput = document.createElement('textarea');
+            tempInput.value = address;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast("Copied: 3004 Charles St, Rockford, IL 61108");
+            } catch (err) {
+                showToast("Address: 3004 Charles St, Rockford, IL 61108");
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('toast-msg');
+            document.getElementById('toast-text').textContent = message;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
